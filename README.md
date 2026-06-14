@@ -1,13 +1,5 @@
 # Neonatal Birth Weight Regression Analysis
 
-## Repository Name
-
-`neonatal-birth-weight-regression`
-
-## Description
-
-Inferential statistics and multiple linear regression in R to model neonatal birth weight from maternal, delivery, and newborn measurements.
-
 ## Overview
 
 This project analyzes a dataset of 2,500 newborns from three hospitals. The goal is to understand which variables are associated with neonatal birth weight and to build an interpretable regression model for statistical explanation and approximate prediction.
